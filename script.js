@@ -1,9 +1,1 @@
-document.getElementById('year').textContent=new Date().getFullYear();
-const toggle=document.getElementById('langToggle');
-let language='en';
-toggle.addEventListener('click',()=>{
- language=language==='en'?'as':'en';
- document.documentElement.lang=language==='as'?'as':'en';
- document.querySelectorAll('[data-en][data-as]').forEach(el=>{el.textContent=el.dataset[language];});
- toggle.textContent=language==='en'?'অসমীয়া':'English';
-});
+const y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();let lang='en';const lb=document.getElementById('langBtn');if(lb)lb.addEventListener('click',()=>{lang=lang==='en'?'as':'en';document.documentElement.lang=lang==='as'?'as':'en';document.querySelectorAll('[data-en][data-as]').forEach(el=>el.innerHTML=el.dataset[lang]);lb.textContent=lang==='en'?'অসমীয়া':'English';});const mb=document.getElementById('menuBtn'),nav=document.getElementById('nav');if(mb&&nav){mb.addEventListener('click',()=>{nav.classList.toggle('open');mb.textContent=nav.classList.contains('open')?'✕':'☰';});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mb.textContent='☰';}));}
