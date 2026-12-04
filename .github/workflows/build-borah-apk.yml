@@ -1,5 +1,5 @@
 
-name: Build BORAH CONSTRUCTION APK
+name: Build BORAH CONSTRUCTION APk
 
 on:
   workflow_dispatch:
