@@ -1,898 +1,172 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#10243b">
-<meta name="description" content="BORAH CONSTRUCTION & ENGINEERING - Building Construction and Civil Engineering Services in Assam and Arunachal Pradesh.">
-<title>BORAH CONSTRUCTION & ENGINEERING</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-
-<style>
-  
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-  margin-top: 25px;
-}
-
-.gallery-grid img {
-  width: 100%;
-  height: 250px;
-  object-fit: cover;
-  border-radius: 12px;
-  display: block;
-}
-
-@media (max-width: 600px) {
-  .gallery-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-  }
-
-  .gallery-grid img {
-    height: 165px;
-  }
-}
-  
-:root{
-  --navy:#10243b;
-  --blue:#1b456b;
-  --gold:#d6a843;
-  --light:#f5f7fa;
-  --text:#26384b;
-  --muted:#617184;
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-
-html{
-  scroll-behavior:smooth;
-  scroll-padding-top:90px;
-}
-
-body{
-  font-family:'DM Sans',Arial,sans-serif;
-  color:var(--text);
-  line-height:1.75;
-  font-size:17px;
-  overflow-x:hidden;
-}
-
-img{max-width:100%;display:block}
-a{text-decoration:none;color:inherit}
-button,input,textarea{font:inherit}
-
-.container{
-  width:90%;
-  max-width:1180px;
-  margin:auto;
-}
-
-/* TOP BAR */
-
-.topbar{
-  background:var(--navy);
-  color:white;
-  padding:10px 5%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:8px 20px;
-  font-size:14px;
-}
-
-.topbar a{color:#f3cd78}
-
-/* HEADER */
-
-header{
-  min-height:82px;
-  padding:12px 5%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  background:white;
-  position:sticky;
-  top:0;
-  z-index:1000;
-  box-shadow:0 3px 18px #00000012;
-}
-
-.brand{
-  display:flex;
-  align-items:center;
-  gap:12px;
-}
-
-.brand-mark{
-  width:50px;
-  height:50px;
-  border:2px solid var(--gold);
-  border-radius:10px;
-  display:grid;
-  place-items:center;
-  color:var(--gold);
-  font-size:21px;
-  font-weight:800;
-}
-
-.brand-name{
-  color:var(--navy);
-  font-size:18px;
-  line-height:1.25;
-  font-weight:800;
-}
-
-.brand-name span{
-  display:block;
-  color:#ae7d23;
-  font-size:11px;
-  letter-spacing:2px;
-}
-
-nav{
-  display:flex;
-  align-items:center;
-  gap:22px;
-}
-
-nav a{
-  font-size:15px;
-  font-weight:700;
-  color:var(--navy);
-}
-
-nav a:hover{color:#b7862b}
-
-.lang{
-  border:1px solid var(--gold);
-  background:white;
-  color:var(--navy);
-  border-radius:6px;
-  padding:9px 13px;
-  font-weight:700;
-  cursor:pointer;
-}
-
-.menu-btn{
-  display:none;
-  border:0;
-  background:none;
-  color:var(--navy);
-  font-size:29px;
-  cursor:pointer;
-}
-
-/* HERO */
-
-.hero{
-  min-height:570px;
-  position:relative;
-  display:flex;
-  align-items:center;
-  overflow:hidden;
-  background:var(--navy);
-}
-
-.hero-photo{
-  position:absolute;
-  inset:0;
-}
-
-.hero-photo img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center;
-}
-
-.hero:after{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(
-    90deg,
-    rgba(5,19,34,.94),
-    rgba(5,19,34,.76),
-    rgba(5,19,34,.28)
-  );
-}
-
-.hero-content{
-  position:relative;
-  z-index:2;
-  color:white;
-  width:90%;
-  max-width:1180px;
-  margin:auto;
-  padding:85px 0;
-}
-
-.eyebrow{
-  color:#f1c86b;
-  font-size:14px;
-  font-weight:800;
-  letter-spacing:2px;
-}
-
-.hero h1{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(38px,5vw,62px);
-  line-height:1.2;
-  max-width:780px;
-  margin:18px 0;
-}
-
-.hero p{
-  color:#edf1f5;
-  font-size:18px;
-  max-width:650px;
-  margin-bottom:28px;
-}
-
-.btn{
-  display:inline-block;
-  background:var(--gold);
-  color:var(--navy);
-  padding:13px 23px;
-  border-radius:5px;
-  font-size:16px;
-  font-weight:800;
-  margin:5px 8px 5px 0;
-  transition:.2s;
-}
-
-.btn:hover{
-  background:#f1cb73;
-  transform:translateY(-2px);
-}
-
-.btn-outline{
-  background:transparent;
-  border:1px solid white;
-  color:white;
-}
-
-/* STATS */
-
-.stats{
-  background:var(--navy);
-  color:white;
-  padding:30px 5%;
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:20px;
-  text-align:center;
-}
-
-.stat strong{
-  display:block;
-  color:#f0c76b;
-  font-size:25px;
-}
-
-.stat span{
-  color:#e0e7ee;
-  font-size:15px;
-}
-
-/* COMMON SECTION */
-
-section{padding:78px 0}
-
-.section-heading{
-  text-align:center;
-  margin-bottom:45px;
-}
-
-.section-heading small{
-  color:#ae7d23;
-  font-size:14px;
-  letter-spacing:2px;
-  font-weight:800;
-}
-
-.section-heading h2{
-  font-family:'Playfair Display',serif;
-  color:var(--navy);
-  font-size:clamp(29px,4vw,39px);
-  line-height:1.3;
-  margin:10px 0;
-}
-
-.section-heading p{
-  max-width:700px;
-  margin:auto;
-  color:var(--muted);
-  font-size:17px;
-}
-
-/* ABOUT */
-
-.about-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:50px;
-  align-items:center;
-}
-
-.about-img{
-  height:390px;
-  overflow:hidden;
-  border-radius:12px;
-  box-shadow:12px 12px 0 #e6c574;
-}
-
-.about-img img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-
-.about-text h2{
-  font-family:'Playfair Display',serif;
-  color:var(--navy);
-  font-size:34px;
-  line-height:1.3;
-  margin:12px 0 18px;
-}
-
-.about-text p{
-  color:var(--muted);
-  font-size:17px;
-  margin-bottom:15px;
-}
-
-.check-list{
-  list-style:none;
-  margin:18px 0;
-}
-
-.check-list li{
-  padding:6px 0;
-  font-size:16px;
-}
-
-.check-list li:before{
-  content:"✓";
-  color:#b7862b;
-  font-weight:900;
-  margin-right:12px;
-}
-
-/* SERVICES */
-
-.services{background:var(--light)}
-
-.cards{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:24px;
-}
-
-.card{
-  background:white;
-  padding:28px;
-  border-radius:10px;
-  border:1px solid #e7ebef;
-  box-shadow:0 6px 22px #10243b0b;
-  transition:.25s;
-}
-
-.card:hover{
-  transform:translateY(-5px);
-  box-shadow:0 12px 28px #10243b18;
-}
-
-.card-icon{
-  width:55px;
-  height:55px;
-  background:#fff3d5;
-  color:#a87920;
-  display:grid;
-  place-items:center;
-  border-radius:10px;
-  font-size:27px;
-  margin-bottom:17px;
-}
-
-.card h3{
-  color:var(--navy);
-  font-size:20px;
-  margin-bottom:10px;
-}
-
-.card p{
-  color:var(--muted);
-  font-size:16px;
-}
-
-/* WHY CHOOSE US */
-
-.why{
-  background:var(--navy);
-  color:white;
-}
-
-.why .section-heading h2{color:white}
-.why .section-heading p{color:#d8e1eb}
-
-.why .card{
-  background:#183653;
-  border-color:#31506b;
-}
-
-.why .card h3{color:#f2ca70}
-.why .card p{color:#d8e1eb}
-
-/* PROJECT GALLERY */
-
-<section id="gallery" class="section">
-  <div class="container">
-    <h2>Our Projects & Gallery</h2>
-    <p>A glimpse of construction activities and project work.</p>
-
-    <div class="gallery-grid">
-      <img src="IMG-20261129-WA0003.jpg" alt="Construction Project 1">
-      <img src="IMG-20261129-WA0004.jpg" alt="Construction Project 2">
-      <img src="IMG-20261129-WA0005.jpg" alt="Construction Project 3">
-      <img src="IMG-20261129-WA0006.jpg" alt="Construction Project 4">
-      <img src="IMG-20261129-WA0008.jpg" alt="Construction Project 5">
-      <img src="construction-site.png" alt="Construction Site">
-    </div>
-  </div>
-</section>
-
-/* CALL TO ACTION */
-
-.cta{
-  background:linear-gradient(110deg,#10243b,#1d466a);
-  text-align:center;
-  color:white;
-  padding:70px 6%;
-}
-
-.cta h2{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(28px,4vw,38px);
-  margin-bottom:15px;
-}
-
-.cta p{
-  color:#e0e8f0;
-  font-size:17px;
-  margin-bottom:22px;
-}
-
-/* CONTACT */
-
-.contact{background:var(--light)}
-
-.contact-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:30px;
-}
-
-.contact-info,.contact-form{
-  background:white;
-  padding:30px;
-  border-radius:10px;
-  box-shadow:0 5px 20px #00000009;
-}
-
-.contact-info h3,.contact-form h3{
-  color:var(--navy);
-  font-size:23px;
-  margin-bottom:18px;
-}
-
-.contact-item{
-  padding:13px 0;
-  border-bottom:1px solid #edf0f3;
-  color:var(--muted);
-  overflow-wrap:anywhere;
-}
-
-.contact-item strong{
-  display:block;
-  color:var(--navy);
-}
-
-.contact-item a{color:#a87920}
-
-.contact-form input,
-.contact-form textarea{
-  width:100%;
-  padding:14px;
-  margin-bottom:14px;
-  border:1px solid #dce2e8;
-  border-radius:6px;
-  font-size:16px;
-}
-
-.contact-form textarea{
-  min-height:125px;
-  resize:vertical;
-}
-
-.contact-form button{
-  border:0;
-  cursor:pointer;
-}
-
-/* FOOTER */
-
-footer{
-  background:#091a2c;
-  color:#d8e0e8;
-  padding:35px 6%;
-  text-align:center;
-}
-
-.footer-brand{
-  font-weight:800;
-  font-size:22px;
-  color:#f0c76d;
-}
-
-footer p{
-  font-size:14px;
-  margin:8px 0;
-}
-
-footer a{color:#f0c76d}
-
-/* WHATSAPP */
-
-.whatsapp{
-  position:fixed;
-  right:18px;
-  bottom:18px;
-  z-index:999;
-  background:#20b85a;
-  color:white;
-  border-radius:40px;
-  padding:12px 18px;
-  font-size:15px;
-  font-weight:800;
-  box-shadow:0 4px 15px #0003;
-}
-
-/* TABLET */
-
-@media(max-width:950px){
-  nav{gap:13px}
-  nav a{font-size:13px}
-  .cards{grid-template-columns:repeat(2,1fr)}
-}
-
-/* MOBILE */
-
-@media(max-width:700px){
-
-  body{font-size:16px}
-
-  .topbar{
-    justify-content:center;
-    text-align:center;
-    font-size:12px;
-    padding:10px 4%;
-  }
-
-  header{
-    min-height:70px;
-    padding:10px 5%;
-  }
-
-  .brand-mark{
-    width:42px;
-    height:42px;
-    font-size:18px;
-  }
-
-  .brand-name{font-size:14px}
-  .brand-name span{font-size:9px}
-
-  .menu-btn{display:block}
-
-  nav{
-    display:none;
-    position:absolute;
-    top:70px;
-    left:0;
-    width:100%;
-    background:white;
-    padding:18px 6%;
-    box-shadow:0 8px 15px #0002;
-    flex-direction:column;
-    align-items:flex-start;
-    gap:12px;
-  }
-
-  nav.open{display:flex}
-
-  nav a{
-    font-size:16px;
-    padding:4px 0;
-  }
-
-  .hero{min-height:510px}
-
-  .hero-content{padding:65px 0}
-
-  .hero h1{
-    font-size:37px;
-    line-height:1.2;
-  }
-
-  .hero p{font-size:16px}
-
-  .stats{
-    grid-template-columns:repeat(2,1fr);
-    padding:25px 4%;
-    gap:22px;
-  }
-
-  .stat strong{font-size:22px}
-  .stat span{font-size:13px}
-
-  section{padding:55px 0}
-
-  .section-heading{margin-bottom:32px}
-
-  .section-heading h2{font-size:29px}
-
-  .section-heading p{font-size:16px}
-
-  .about-grid,.contact-grid{
-    grid-template-columns:1fr;
-    gap:28px;
-  }
-
-  .about-img{height:270px}
-
-  .about-text h2{font-size:29px}
-
-  .about-text p{font-size:16px}
-
-  .cards{grid-template-columns:1fr}
-
-  .card{padding:24px}
-
-  .card h3{font-size:20px}
-
-  .card p{font-size:16px}
-
-  .gallery-grid{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:10px;
-  }
-
-  .gallery-grid img{
-    height:165px;
-    border-radius:7px;
-  }
-
-  .cta{padding:55px 6%}
-
-  .contact-info,.contact-form{padding:22px}
-
-  .whatsapp{
-    right:12px;
-    bottom:12px;
-    padding:11px 15px;
-    font-size:14px;
-  }
-}
-
-/* SMALL MOBILE */
-
-@media(max-width:380px){
-  .hero h1{font-size:32px}
-  .gallery-grid img{height:140px}
-  .brand-name{font-size:12px}
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a2d">
+  <meta name="description" content="BORAH CONSTRUCTION & ENGINEERING provides residential, commercial, RCC and civil construction services across Assam and Arunachal Pradesh.">
+  <meta name="keywords" content="Borah Construction, construction company Assam, Duliajan construction, RCC work, building construction, Arunachal Pradesh">
+  <meta property="og:title" content="BORAH CONSTRUCTION & ENGINEERING">
+  <meta property="og:description" content="Building with strength. Delivering with trust. Construction services across Assam and Arunachal Pradesh.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="borah-construction-banner.png">
+  <title>BORAH CONSTRUCTION & ENGINEERING | Building Your Dreams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Analytics: existing measurement ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7W25XW08WQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7W25XW08WQ');
+  </script>
 </head>
-
 <body>
-
-<div class="topbar">
-  <span>📍 Assam & Arunachal Pradesh, India</span>
-  <span>📞 <a href="tel:+918255063718">8255063718</a> | <a href="tel:+916900885745">6900885745</a></span>
-  <span>✉ <a href="mailto:borah7403@gmail.com">borah7403@gmail.com</a></span>
-</div>
-
-<header>
-  <a href="#home" class="brand">
-    <div class="brand-mark">BC</div>
-    <div class="brand-name">
-      BORAH CONSTRUCTION
-      <span>& ENGINEERING</span>
-    </div>
-  </a>
-
-  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
-
-  <nav id="navigation">
-    <a href="#home" data-en="Home" data-as="মুখ্য পৃষ্ঠা">Home</a>
-    <a href="#about" data-en="About Us" data-as="আমাৰ বিষয়ে">About Us</a>
-    <a href="#services" data-en="Services" data-as="সেৱাসমূহ">Services</a>
-    <a href="#projects" data-en="Projects" data-as="প্ৰকল্পসমূহ">Projects</a>
-    <a href="#contact" data-en="Contact" data-as="যোগাযোগ">Contact</a>
-    <button class="lang" id="langButton">অসমীয়া</button>
-  </nav>
-</header>
-
-<main>
-
-<section class="hero" id="home">
-  <div class="hero-photo">
-    <img src="https://raw.githubusercontent.com/borahconstruction96-jpg/borah-construction-website/main/IMG-20261129-WA0003.jpg" alt="BORAH CONSTRUCTION Building Project">
-  </div>
-
-  <div class="hero-content">
-    <div class="eyebrow" data-en="BUILDING TRUST • CREATING FUTURE" data-as="বিশ্বাস গঢ়োঁ • ভৱিষ্যৎ নিৰ্মাণ কৰোঁ">
-      BUILDING TRUST • CREATING FUTURE
-    </div>
-
-    <h1 data-en="Building Your Dreams With Quality & Excellence" data-as="গুণগত মান আৰু উৎকৃষ্টতাৰে আপোনাৰ সপোনৰ নিৰ্মাণ">
-      Building Your Dreams With Quality & Excellence
-    </h1>
-
-    <p data-en="Professional building construction and civil engineering services across Assam and Arunachal Pradesh. We believe in quality, commitment and customer satisfaction."
-       data-as="অসম আৰু অৰুণাচল প্ৰদেশত পেছাদাৰী গৃহ নিৰ্মাণ আৰু অসামৰিক অভিযান্ত্ৰিক সেৱা। গুণগত মান, দায়বদ্ধতা আৰু গ্ৰাহকৰ সন্তুষ্টিয়েই আমাৰ লক্ষ্য।">
-      Professional building construction and civil engineering services across Assam and Arunachal Pradesh. We believe in quality, commitment and customer satisfaction.
-    </p>
-
-    <a href="#contact" class="btn" data-en="Get In Touch" data-as="যোগাযোগ কৰক">Get In Touch</a>
-    <a href="#projects" class="btn btn-outline" data-en="View Our Projects" data-as="আমাৰ প্ৰকল্প চাওক">View Our Projects</a>
-  </div>
-</section>
-
-<div class="stats">
-  <div class="stat">
-    <strong>Quality</strong>
-    <span data-en="Construction Standards" data-as="নিৰ্মাণৰ মানদণ্ড">Construction Standards</span>
-  </div>
-  <div class="stat">
-    <strong>Reliable</strong>
-    <span data-en="Professional Services" data-as="পেছাদাৰী সেৱা">Professional Services</span>
-  </div>
-  <div class="stat">
-    <strong>Assam</strong>
-    <span data-en="Project Coverage" data-as="প্ৰকল্পৰ কৰ্মক্ষেত্ৰ">Project Coverage</span>
-  </div>
-  <div class="stat">
-    <strong>Arunachal</strong>
-    <span data-en="Project Coverage" data-as="প্ৰকল্পৰ কৰ্মক্ষেত্ৰ">Project Coverage</span>
-  </div>
-</div>
-
-<section id="about">
-  <div class="container about-grid">
-    <div class="about-img">
-      <img src="https://raw.githubusercontent.com/borahconstruction96-jpg/borah-construction-website/main/IMG-20261129-WA0004.jpg" alt="Borah Construction Work" loading="lazy">
-    </div>
-
-    <div class="about-text">
-      <div class="eyebrow" data-en="WHO WE ARE" data-as="আমি কোন">WHO WE ARE</div>
-
-      <h2 data-en="About BORAH CONSTRUCTION & ENGINEERING" data-as="BORAH CONSTRUCTION & ENGINEERING-ৰ বিষয়ে">
-        About BORAH CONSTRUCTION & ENGINEERING
-      </h2>
-
-      <p data-en="BORAH CONSTRUCTION & ENGINEERING is a construction service business committed to delivering dependable building and civil engineering work."
-         data-as="BORAH CONSTRUCTION & ENGINEERING হৈছে নিৰ্ভৰযোগ্য গৃহ নিৰ্মাণ আৰু অসামৰিক অভিযান্ত্ৰিক কামৰ প্ৰতি দায়বদ্ধ এটা নিৰ্মাণ প্ৰতিষ্ঠান।">
-        BORAH CONSTRUCTION & ENGINEERING is a construction service business committed to delivering dependable building and civil engineering work.
-      </p>
-
-      <p data-en="Our focus is on proper workmanship, responsible project execution and long-term customer relationships."
-         data-as="আমাৰ মূল লক্ষ্য হৈছে উন্নত কাৰিকৰী কাম, দায়িত্বশীল প্ৰকল্প পৰিচালনা আৰু গ্ৰাহকৰ সৈতে দীৰ্ঘম্যাদী সু-সম্পৰ্ক।">
-        Our focus is on proper workmanship, responsible project execution and long-term customer relationships.
-      </p>
-
-      <ul class="check-list">
-        <li data-en="Building and civil construction" data-as="গৃহ আৰু অসামৰিক নিৰ্মাণ">Building and civil construction</li>
-        <li data-en="Foundation and RCC work" data-as="ফাউণ্ডেচন আৰু RCC-ৰ কাম">Foundation and RCC work</li>
-        <li data-en="Private and eligible government projects" data-as="ব্যক্তিগত আৰু যোগ্য চৰকাৰী প্ৰকল্প">Private and eligible government projects</li>
-        <li data-en="Serving Assam and Arunachal Pradesh" data-as="অসম আৰু অৰুণাচল প্ৰদেশত সেৱা">Serving Assam and Arunachal Pradesh</li>
-      </ul>
-
-      <a href="#contact" class="btn" data-en="Contact Our Team" data-as="আমাৰ দলৰ সৈতে যোগাযোগ কৰক">Contact Our Team</a>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span data-en="Serving Assam & Arunachal Pradesh" data-as="অসম আৰু অৰুণাচল প্ৰদেশত সেৱা আগবঢ়াইছোঁ">Serving Assam & Arunachal Pradesh</span>
+      <div class="top-links"><a href="tel:+918255063718">+91 82550 63718</a><span>•</span><a href="tel:+916900885745">+91 69008 85745</a></div>
     </div>
   </div>
-</section>
 
-<section class="services" id="services">
-  <div class="container">
-    <div class="section-heading">
-      <small data-en="WHAT WE DO" data-as="আমাৰ সেৱাসমূহ">WHAT WE DO</small>
-      <h2 data-en="Our Services" data-as="আমাৰ সেৱাসমূহ">Our Services</h2>
-      <p data-en="Construction solutions designed around quality, safety and customer requirements."
-         data-as="গুণগত মান, সুৰক্ষা আৰু গ্ৰাহকৰ প্ৰয়োজনীয়তাক গুৰুত্ব দি নিৰ্মাণ সেৱা আগবঢ়োৱা হয়।">
-        Construction solutions designed around quality, safety and customer requirements.
-      </p>
-    </div>
-
-    <div class="cards">
-      <div class="card">
-        <div class="card-icon">🏢</div>
-        <h3 data-en="Building Construction" data-as="গৃহ নিৰ্মাণ">Building Construction</h3>
-        <p data-en="Residential and commercial building construction services." data-as="আৱাসিক আৰু বাণিজ্যিক অট্টালিকা নিৰ্মাণৰ সেৱা।">Residential and commercial building construction services.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🏗️</div>
-        <h3 data-en="Foundation Work" data-as="ফাউণ্ডেচনৰ কাম">Foundation Work</h3>
-        <p data-en="Foundation, excavation and structural base construction." data-as="ফাউণ্ডেচন, মাটি খন্দা আৰু গাঁথনিৰ আধাৰ নিৰ্মাণ।">Foundation, excavation and structural base construction.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🧱</div>
-        <h3 data-en="RCC Work" data-as="RCC-ৰ কাম">RCC Work</h3>
-        <p data-en="Reinforced concrete columns, beams, slabs and structural work." data-as="RCC কলম, বীম, স্লেব আৰু গাঁথনিগত নিৰ্মাণৰ কাম।">Reinforced concrete columns, beams, slabs and structural work.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">📐</div>
-        <h3 data-en="Civil Engineering" data-as="চিভিল ইঞ্জিনিয়াৰিং">Civil Engineering</h3>
-        <p data-en="Civil construction support and project coordination." data-as="চিভিল নিৰ্মাণৰ সহায় আৰু প্ৰকল্পৰ সমন্বয়।">Civil construction support and project coordination.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🏠</div>
-        <h3 data-en="Renovation & Repair" data-as="পুনৰ নিৰ্মাণ আৰু মেৰামতি">Renovation & Repair</h3>
-        <p data-en="Building renovation, improvement and repair work." data-as="অট্টালিকাৰ পুনৰ নিৰ্মাণ, উন্নীতকৰণ আৰু মেৰামতিৰ কাম।">Building renovation, improvement and repair work.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🏛️</div>
-        <h3 data-en="Government & Private Projects" data-as="চৰকাৰী আৰু ব্যক্তিগত প্ৰকল্প">Government & Private Projects</h3>
-        <p data-en="Construction services for private clients and eligible tender projects." data-as="ব্যক্তিগত গ্ৰাহক আৰু যোগ্য নিবিদা প্ৰকল্পৰ বাবে নিৰ্মাণ সেৱা।">Construction services for private clients and eligible tender projects.</p>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Borah Construction home">
+        <span class="brand-mark">BC<span>+</span></span>
+        <span class="brand-copy"><strong>BORAH CONSTRUCTION</strong><small>& ENGINEERING</small></span>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="#home" data-en="Home" data-as="মুখ্যপৃষ্ঠা">Home</a>
+        <a href="#about" data-en="About" data-as="আমাৰ বিষয়ে">About</a>
+        <a href="#services" data-en="Services" data-as="সেৱাসমূহ">Services</a>
+        <a href="#projects" data-en="Projects" data-as="প্ৰকল্পসমূহ">Projects</a>
+        <a href="#team" data-en="Our Approach" data-as="আমাৰ কামৰ পদ্ধতি">Our Approach</a>
+        <a href="#contact" data-en="Contact" data-as="যোগাযোগ">Contact</a>
+      </nav>
+      <div class="nav-tools">
+        <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">অসমীয়া</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><i></i><i></i><i></i></button>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-<section class="why">
-  <div class="container">
-    <div class="section-heading">
-      <small data-en="OUR COMMITMENT" data-as="আমাৰ প্ৰতিশ্ৰুতি">OUR COMMITMENT</small>
-      <h2 data-en="Why Choose Us?" data-as="আমাক কিয় বাছনি কৰিব?">Why Choose Us?</h2>
-      <p data-en="We aim to build lasting trust through responsible work and professional service."
-         data-as="দায়িত্বশীল কাম আৰু পেছাদাৰী সেৱাৰ জৰিয়তে দীৰ্ঘস্থায়ী বিশ্বাস গঢ়ি তোলাই আমাৰ লক্ষ্য।">
-        We aim to build lasting trust through responsible work and professional service.
-      </p>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="eyebrow"><span></span><span data-en="CONSTRUCTION • ENGINEERING • CIVIL WORKS" data-as="নিৰ্মাণ • অভিযান্ত্ৰিক • অসামৰিক কাম">CONSTRUCTION • ENGINEERING • CIVIL WORKS</span></div>
+        <h1 data-en="Building with strength.<br><em>Delivering with trust.</em>" data-as="দৃঢ়তাৰে নিৰ্মাণ।<br><em>বিশ্বাসেৰে সেৱা।</em>">Building with strength.<br><em>Delivering with trust.</em></h1>
+        <p data-en="Reliable building construction and civil engineering services for residential, commercial and eligible institutional projects across Assam and Arunachal Pradesh." data-as="অসম আৰু অৰুণাচল প্ৰদেশত আৱাসিক, বাণিজ্যিক আৰু যোগ্য প্ৰতিষ্ঠানিক প্ৰকল্পৰ বাবে নিৰ্ভৰযোগ্য গৃহ নিৰ্মাণ আৰু অসামৰিক অভিযান্ত্ৰিক সেৱা।">Reliable building construction and civil engineering services for residential, commercial and eligible institutional projects across Assam and Arunachal Pradesh.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#contact" data-en="Discuss Your Project" data-as="আপোনাৰ প্ৰকল্পৰ বিষয়ে আলোচনা কৰক">Discuss Your Project</a>
+          <a class="btn btn-outline" href="#projects" data-en="Explore Our Work" data-as="আমাৰ কাম চাওক">Explore Our Work</a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span data-en="Quality • Commitment • Clear Communication" data-as="গুণগত মান • দায়বদ্ধতা • স্পষ্ট যোগাযোগ">Quality • Commitment • Clear Communication</span></div>
+      </div>
+      <div class="hero-side-label">BORAH CONSTRUCTION & ENGINEERING</div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div><strong>01</strong><span data-en="Residential Construction" data-as="আৱাসিক নিৰ্মাণ">Residential Construction</span></div>
+        <div><strong>02</strong><span data-en="Commercial Buildings" data-as="বাণিজ্যিক অট্টালিকা">Commercial Buildings</span></div>
+        <div><strong>03</strong><span data-en="RCC & Civil Works" data-as="RCC আৰু অসামৰিক কাম">RCC & Civil Works</span></div>
+        <div><strong>04</strong><span data-en="Assam & Arunachal" data-as="অসম আৰু অৰুণাচল">Assam & Arunachal</span></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container two-col">
+        <div class="about-visual">
+          <img src="borah-construction-banner.png" alt="BORAH CONSTRUCTION & ENGINEERING project photograph" onerror="if(this.dataset.fallback!=='used'){this.dataset.fallback='used';this.src='construction-site.png'}else{this.style.display='none'}">
+          <div class="visual-caption"><b>BUILT ON TRUST</b><span data-en="A practical, client-focused approach to construction." data-as="নিৰ্মাণত ব্যৱহাৰিক আৰু গ্ৰাহককেন্দ্ৰিক পদ্ধতি।">A practical, client-focused approach to construction.</span></div>
+        </div>
+        <div class="section-copy">
+          <div class="section-kicker" data-en="ABOUT OUR COMPANY" data-as="আমাৰ প্ৰতিষ্ঠানৰ বিষয়ে">ABOUT OUR COMPANY</div>
+          <h2 data-en="Strong foundations.<br><em>Lasting relationships.</em>" data-as="মজবুত ভেটি।<br><em>দীৰ্ঘস্থায়ী সম্পৰ্ক।</em>">Strong foundations.<br><em>Lasting relationships.</em></h2>
+          <p data-en="BORAH CONSTRUCTION & ENGINEERING is a construction and civil works service provider based in Duliajan, Dibrugarh, Assam. We focus on dependable workmanship, practical coordination and clear communication throughout each project." data-as="BORAH CONSTRUCTION & ENGINEERING অসমৰ ডিব্ৰুগড় জিলাৰ দুলীয়াজানস্থিত এটা নিৰ্মাণ আৰু অসামৰিক কামৰ সেৱা প্ৰতিষ্ঠান। প্ৰতিটো প্ৰকল্পতে নিৰ্ভৰযোগ্য কাম, ব্যৱহাৰিক সমন্বয় আৰু স্পষ্ট যোগাযোগক আমি গুৰুত্ব দিওঁ।">BORAH CONSTRUCTION & ENGINEERING is a construction and civil works service provider based in Duliajan, Dibrugarh, Assam. We focus on dependable workmanship, practical coordination and clear communication throughout each project.</p>
+          <ul class="check-list">
+            <li data-en="Residential and commercial building construction" data-as="আৱাসিক আৰু বাণিজ্যিক অট্টালিকা নিৰ্মাণ">Residential and commercial building construction</li>
+            <li data-en="Foundation, RCC, columns, beams and slab works" data-as="ভেটি, RCC, স্তম্ভ, বীম আৰু ছাদৰ কাম">Foundation, RCC, columns, beams and slab works</li>
+            <li data-en="Service coverage across Assam and Arunachal Pradesh" data-as="অসম আৰু অৰুণাচল প্ৰদেশত সেৱা">Service coverage across Assam and Arunachal Pradesh</li>
+          </ul>
+          <a class="text-link" href="#contact" data-en="Talk to our team →" data-as="আমাৰ দলৰ সৈতে কথা পাতক →">Talk to our team →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="section-kicker" data-en="WHAT WE DO" data-as="আমি কি কি কাম কৰোঁ">WHAT WE DO</div><h2 data-en="Construction services<br><em>built around your needs.</em>" data-as="আপোনাৰ প্ৰয়োজন অনুসৰি<br><em>নিৰ্মাণ সেৱা।</em>">Construction services<br><em>built around your needs.</em></h2></div>
+          <p data-en="From early-stage site work to structural construction, discuss your project requirements with our team." data-as="প্ৰাথমিক চাইটৰ কামৰ পৰা গাঁথনিগত নিৰ্মাণলৈকে—আপোনাৰ প্ৰকল্পৰ প্ৰয়োজনীয়তা আমাৰ সৈতে আলোচনা কৰক।">From early-stage site work to structural construction, discuss your project requirements with our team.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card"><span class="service-no">01</span><div class="service-icon">⌂</div><h3 data-en="Building Construction" data-as="অট্টালিকা নিৰ্মাণ">Building Construction</h3><p data-en="Residential and commercial building construction planned around the project scope and client requirements." data-as="প্ৰকল্পৰ পৰিসৰ আৰু গ্ৰাহকৰ প্ৰয়োজন অনুসৰি আৱাসিক আৰু বাণিজ্যিক অট্টালিকা নিৰ্মাণ।">Residential and commercial building construction planned around the project scope and client requirements.</p></article>
+          <article class="service-card"><span class="service-no">02</span><div class="service-icon">▦</div><h3 data-en="Foundation & RCC Works" data-as="ভেটি আৰু RCC কাম">Foundation & RCC Works</h3><p data-en="Foundation, reinforcement, columns, beams, slabs and related reinforced concrete works." data-as="ভেটি, ৰডৰ কাম, স্তম্ভ, বীম, ছাদ আৰু সংশ্লিষ্ট RCC কাম।">Foundation, reinforcement, columns, beams, slabs and related reinforced concrete works.</p></article>
+          <article class="service-card"><span class="service-no">03</span><div class="service-icon">⌑</div><h3 data-en="Structural & Civil Works" data-as="গাঁথনিগত আৰু অসামৰিক কাম">Structural & Civil Works</h3><p data-en="Civil construction activities, structural work coordination and site execution." data-as="অসামৰিক নিৰ্মাণ, গাঁথনিগত কামৰ সমন্বয় আৰু চাইটত কাম সম্পাদন।">Civil construction activities, structural work coordination and site execution.</p></article>
+          <article class="service-card"><span class="service-no">04</span><div class="service-icon">⚒</div><h3 data-en="Repair & Renovation" data-as="মেৰামতি আৰু নৱীকৰণ">Repair & Renovation</h3><p data-en="Building repair, renovation and other agreed construction-related work." data-as="অট্টালিকা মেৰামতি, নৱীকৰণ আৰু চুক্তিবদ্ধ অন্যান্য নিৰ্মাণ-সম্পৰ্কীয় কাম।">Building repair, renovation and other agreed construction-related work.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section section" id="projects">
+      <div class="container">
+        <div class="section-heading light-heading">
+          <div><div class="section-kicker" data-en="PROJECT GALLERY" data-as="প্ৰকল্পৰ ফটো">PROJECT GALLERY</div><h2 data-en="Work in progress.<br><em>Built with purpose.</em>" data-as="চলি থকা কাম।<br><em>দায়বদ্ধতাৰে নিৰ্মাণ।</em>">Work in progress.<br><em>Built with purpose.</em></h2></div>
+          <p data-en="A selection of construction-site photographs. Project details can be shared during a direct enquiry." data-as="নিৰ্মাণস্থলীৰ কিছুমান ফটো। প্ৰকল্পৰ অধিক তথ্যৰ বাবে পোনপটীয়াকৈ যোগাযোগ কৰক।">A selection of construction-site photographs. Project details can be shared during a direct enquiry.</p>
+        </div>
+        <div class="gallery">
+          <figure class="gallery-item large"><img src="IMG-20261129-WA0003.jpg" alt="Construction project photograph" loading="lazy"><figcaption><span>01</span><b data-en="Building Construction" data-as="অট্টালিকা নিৰ্মাণ">Building Construction</b></figcaption></figure>
+          <figure class="gallery-item"><img src="IMG-20261129-WA0004.jpg" alt="Construction project photograph" loading="lazy"><figcaption><span>02</span><b data-en="Site Work" data-as="চাইটৰ কাম">Site Work</b></figcaption></figure>
+          <figure class="gallery-item"><img src="IMG-20261129-WA0005.jpg" alt="Construction project photograph" loading="lazy"><figcaption><span>03</span><b data-en="Civil Construction" data-as="অসামৰিক নিৰ্মাণ">Civil Construction</b></figcaption></figure>
+          <figure class="gallery-item"><img src="IMG-20261129-WA0006.jpg" alt="Construction project photograph" loading="lazy"><figcaption><span>04</span><b data-en="Structural Work" data-as="গাঁথনিগত কাম">Structural Work</b></figcaption></figure>
+          <figure class="gallery-item"><img src="IMG-20261129-WA0008.jpg" alt="Construction project photograph" loading="lazy"><figcaption><span>05</span><b data-en="Project Progress" data-as="প্ৰকল্পৰ অগ্ৰগতি">Project Progress</b></figcaption></figure>
+        </div>
+        <div class="gallery-note" data-en="Photographs are illustrative of the company’s work portfolio. Please contact us for project-specific information." data-as="এই ফটোসমূহ প্ৰতিষ্ঠানৰ কামৰ প’ৰ্টফ’লিঅ’ৰ অংশ। নিৰ্দিষ্ট প্ৰকল্পৰ তথ্যৰ বাবে যোগাযোগ কৰক।">Photographs are illustrative of the company’s work portfolio. Please contact us for project-specific information.</div>
+      </div>
+    </section>
+
+    <section class="section approach-section" id="team">
+      <div class="container approach-wrap">
+        <div><div class="section-kicker" data-en="OUR APPROACH" data-as="আমাৰ কামৰ পদ্ধতি">OUR APPROACH</div><h2 data-en="Clear coordination.<br><em>Responsible execution.</em>" data-as="স্পষ্ট সমন্বয়।<br><em>দায়িত্বশীল কাম।</em>">Clear coordination.<br><em>Responsible execution.</em></h2><p data-en="Every project begins with understanding the scope, site conditions, drawings (where available), schedule and client expectations. Work is undertaken according to agreed terms and applicable technical requirements." data-as="প্ৰতিটো প্ৰকল্পৰ আৰম্ভণিতে কামৰ পৰিসৰ, চাইটৰ অৱস্থা, উপলব্ধ নক্সা, সময়সূচী আৰু গ্ৰাহকৰ আশা-আকাংক্ষা বুজি লোৱা হয়। কাম চুক্তিবদ্ধ চৰ্ত আৰু প্ৰযোজ্য কাৰিকৰী প্ৰয়োজন অনুসৰি সম্পাদন কৰা হয়।">Every project begins with understanding the scope, site conditions, drawings (where available), schedule and client expectations. Work is undertaken according to agreed terms and applicable technical requirements.</p></div>
+        <div class="approach-steps"><div><b>01</b><span><strong data-en="Understand" data-as="বুজি লোৱা">Understand</strong><small data-en="Project scope and requirements" data-as="প্ৰকল্পৰ পৰিসৰ আৰু প্ৰয়োজন">Project scope and requirements</small></span></div><div><b>02</b><span><strong data-en="Plan" data-as="পৰিকল্পনা">Plan</strong><small data-en="Site, resources and coordination" data-as="চাইট, সামগ্ৰী আৰু সমন্বয়">Site, resources and coordination</small></span></div><div><b>03</b><span><strong data-en="Execute" data-as="কাম সম্পাদন">Execute</strong><small data-en="Agreed work with clear communication" data-as="স্পষ্ট যোগাযোগেৰে চুক্তিবদ্ধ কাম">Agreed work with clear communication</small></span></div></div>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="container video-wrap">
+        <div><div class="section-kicker" data-en="ON SITE" data-as="নিৰ্মাণস্থলীত">ON SITE</div><h2 data-en="See construction<br><em>in action.</em>" data-as="নিৰ্মাণৰ কাম<br><em>নিজ চকুৰে চাওক।</em>">See construction<br><em>in action.</em></h2><p data-en="Watch a site-work video from BORAH CONSTRUCTION." data-as="BORAH CONSTRUCTION-ৰ চাইটৰ কামৰ ভিডিঅ' চাওক।">Watch a site-work video from BORAH CONSTRUCTION.</p></div>
+        <video controls preload="metadata" poster="construction-site.png"><source src="borah-construction-site-video.mp4" type="video/mp4">Your browser does not support video.</video>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-wrap">
+        <div class="contact-copy"><div class="section-kicker" data-en="LET'S BUILD TOGETHER" data-as="আহক একেলগে নিৰ্মাণ কৰোঁ">LET'S BUILD TOGETHER</div><h2 data-en="Have a project<br><em>in mind?</em>" data-as="আপোনাৰ কোনো<br><em>নিৰ্মাণ প্ৰকল্প আছেনে?</em>">Have a project<br><em>in mind?</em></h2><p data-en="Tell us about your building or civil construction requirements. Our team will be happy to discuss the next steps." data-as="আপোনাৰ গৃহ নিৰ্মাণ বা অসামৰিক প্ৰকল্পৰ বিষয়ে আমাক জনাওক। পৰৱৰ্তী পদক্ষেপৰ বিষয়ে আলোচনা কৰিবলৈ আমাৰ দল সাজু।">Tell us about your building or civil construction requirements. Our team will be happy to discuss the next steps.</p></div>
+        <div class="contact-card">
+          <div class="contact-row"><span>PHONE / WHATSAPP</span><a href="tel:+918255063718">+91 82550 63718</a><a href="tel:+916900885745">+91 69008 85745</a></div>
+          <div class="contact-row"><span>EMAIL</span><a href="mailto:borahconstruction96@gmail.com">borahconstruction96@gmail.com</a></div>
+          <div class="contact-row"><span>LOCATION</span><p>Duliajan, Dibrugarh, Assam, India</p></div>
+          <div class="contact-row"><span>SERVICE AREA</span><p>Assam & Arunachal Pradesh, India</p></div>
+          <a class="btn btn-gold btn-full" href="https://wa.me/918255063718?text=Hello%20BORAH%20CONSTRUCTION%20%26%20ENGINEERING%2C%20I%20would%20like%20to%20discuss%20a%20construction%20project." target="_blank" rel="noopener">Message us on WhatsApp</a>
+          <small class="tender-note">Government / tender works are undertaken subject to applicable registration, eligibility and approvals.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">BC<span>+</span></span><span class="brand-copy"><strong>BORAH CONSTRUCTION</strong><small>& ENGINEERING</small></span></a>
+      <p>© <span id="year"></span> BORAH CONSTRUCTION & ENGINEERING. All rights reserved.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
     </div>
-
-    <div class="cards">
-      <div class="card">
-        <h3 data-en="Quality Work" data-as="উন্নত মানৰ কাম">Quality Work</h3>
-        <p data-en="We focus on workmanship and construction quality." data-as="আমি কাৰিকৰী দক্ষতা আৰু নিৰ্মাণৰ গুণগত মানক অগ্ৰাধিকাৰ দিওঁ।">We focus on workmanship and construction quality.</p>
-      </div>
-
-      <div class="card">
-        <h3 data-en="Dedicated Team" data-as="দক্ষ কৰ্মীদল">Dedicated Team</h3>
-        <p data-en="A committed team for construction and site activities." data-as="নিৰ্মাণ আৰু ছাইটৰ কামৰ বাবে দায়বদ্ধ কৰ্মীদল।">A committed team for construction and site activities.</p>
-      </div>
-
-      <div class="card">
-        <h3 data-en="Customer Commitment" data-as="গ্ৰাহকৰ প্ৰতি দায়বদ্ধতা">Customer Commitment</h3>
-        <p data-en="Clear communication and responsible project coordination." data-as="স্পষ্ট যোগাযোগ আৰু দায়িত্বশীল প্ৰকল্প পৰিচালনা।">Clear communication and responsible project coordination.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="projects">
-  <div class="container">
-    <div class="section-heading">
-      <small data-en="OUR WORK" data-as="আমাৰ কাম">OUR WORK</small>
-      <h2 data-en="Our Projects & Gallery" dat
+  </footer>
+  <a class="floating-whatsapp" href="https://wa.me/918255063718" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WA</a>
+  <script src="script.js"></script>
+</body>
+</html>
